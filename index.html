@@ -1,0 +1,107 @@
+<!--
+  Project: Accessible Payments Dashboard
+  Author: D R Tejaswi Yadav
+  Purpose: Software Engineering Intern Project (Visa-aligned)
+  Description:
+  A simple, accessible, responsive payment dashboard using
+  HTML, CSS, and JavaScript following WCAG principles.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Specifies character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Ensures proper scaling on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Accessible Payments Dashboard</title>
+
+    <!-- Linking external CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER: Contains site title -->
+    <header>
+    <h1 tabindex="0">Payments Dashboard</h1>
+
+    <!-- Navigation menu -->
+    <nav aria-label="Main navigation">
+        <a href="index.html">Dashboard</a> |
+        <a href="transactions.html">Transactions</a> |
+        <a href="add-transaction.html">Add Transaction</a>
+    </nav>
+</header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- Section for recent transactions -->
+        <section aria-labelledby="transactions-heading">
+
+            <!-- Section heading -->
+            <h2 id="transactions-heading">Recent Transactions</h2>
+            <!-- DASHBOARD SUMMARY -->
+<section aria-label="Payment summary">
+
+    <div class="summary-container">
+
+        <div class="summary-card">
+            <h3>Total Transactions</h3>
+            <p id="total-transactions">0</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Total Spent</h3>
+            <p id="total-spent">₹0</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Pending Payments</h3>
+            <p id="pending-count">0</p>
+        </div>
+
+    </div>
+
+</section>
+
+            <!-- Accessible table -->
+            <table role="table" aria-label="List of recent payment transactions">
+
+                <!-- Table header -->
+                <thead>
+                    <tr>
+                        <th scope="col">Date</th>
+                        <th scope="col">Merchant</th>
+                        <th scope="col">Amount</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+
+                <!-- Table body populated using JavaScript -->
+                <tbody id="transaction-body">
+                    <!-- Dynamic rows go here -->
+                </tbody>
+
+            </table>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p tabindex="0">© 2026 Acce`sible Payments Dashboard</p>
+    </footer>
+
+    <!-- Linking JavaScript file -->
+    <script src="js/data.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/script.js"></script>
+
+
+</body>
+</html>
